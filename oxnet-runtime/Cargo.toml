@@ -1,0 +1,65 @@
+[package]
+name = "oxnet-runtime"
+version = "0.1.115"
+edition = "2021"
+license = "Apache-2.0"
+default-run = "oxnet-runtime"
+description = "Sealed coding-agent loop: xAI OAuth, compiled tools, JSONL sessions."
+publish = false
+
+[[bin]]
+name = "oxnet-runtime"
+path = "src/main.rs"
+
+[[bin]]
+name = "oxv1-runtime"
+path = "src/main.rs"
+
+[features]
+default = []
+linux-vendored-openssl = ["dep:openssl-sys"]
+
+[target.'cfg(target_os = "linux")'.dependencies]
+openssl-sys = { version = "0.9.117", optional = true, features = ["vendored"] }
+
+[dependencies]
+base64 = "0.22.1"
+lz4_flex = { version = "0.13.1", default-features = false, features = ["std", "safe-encode", "safe-decode"] }
+lib-diagnostic-output = { path = "../diagnostic-output" }
+pulldown-cmark = { version = "0.10.3", default-features = false, features = ["html"] }
+syntect = { version = "5.3.0", default-features = false, features = ["default-syntaxes", "html", "regex-fancy"] }
+clap = { version = "4.5", features = ["derive"] }
+ox-ai ={ git = "https://github.com/monolexai/OSOX.git", rev = "38f3c6ab3bbf8d1778dc5fcd838e22364dfd5409", features = ["async-transport", "websocket"] }
+ox-auth = { git = "https://github.com/monolexai/OSOX.git", rev = "38f3c6ab3bbf8d1778dc5fcd838e22364dfd5409" }
+ox-wire = { git = "https://github.com/monolexai/OSOX.git", rev = "38f3c6ab3bbf8d1778dc5fcd838e22364dfd5409" }
+oxv1-wire = { path = "../oxv1-wire" }
+oxv1-kernel = { path = "../oxv1-kernel" }
+ox-memory = { git = "https://github.com/monolexai/OSOX.git", rev = "38f3c6ab3bbf8d1778dc5fcd838e22364dfd5409" }
+ox-resources = { git = "https://github.com/monolexai/OSOX.git", rev = "38f3c6ab3bbf8d1778dc5fcd838e22364dfd5409" }
+ox-tool-specs = { git = "https://github.com/monolexai/OSOX.git", rev = "38f3c6ab3bbf8d1778dc5fcd838e22364dfd5409" }
+ox-queue = { git = "https://github.com/monolexai/OSOX.git", rev = "38f3c6ab3bbf8d1778dc5fcd838e22364dfd5409" }
+ox-file-change = { git = "https://github.com/monolexai/OSOX.git", rev = "38f3c6ab3bbf8d1778dc5fcd838e22364dfd5409" }
+ox-session-markdown = { git = "https://github.com/monolexai/OSOX.git", rev = "38f3c6ab3bbf8d1778dc5fcd838e22364dfd5409" }
+oxv1-json = { path = "../oxv1-json" }
+globset = "0.4.18"
+ignore = "0.4.33"
+regex = "1.11.1"
+regex-syntax = "0.8.11"
+grep-regex = "0.1.14"
+grep-searcher = "0.1.17"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["raw_value"] }
+sha2 = "0.10"
+libc = "0.2"
+unicode-normalization = "0.1"
+vte = { version = "=0.15.0", default-features = false }
+uuid = { version = "1", features = ["v4"] }
+rusqlite = { version = "0.32", features = ["bundled", "blob", "backup"] }
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "gif", "bmp", "webp"] }
+
+[dev-dependencies]
+ed25519-dalek = "2"
+tungstenite = { version = "=0.30.0", default-features = false, features = ["handshake"] }
+
+[profile.dev.package.sha2]
+opt-level = 3

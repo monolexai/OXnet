@@ -1,0 +1,14 @@
+{
+  "name": "oxnet-runtime",
+  "version": "0.1.115",
+  "description": "OXnet headless host for local and authenticated remote agent execution",
+  "ai_use": "Run an installed OXnet host with an explicit root, socket and native provider configuration. Machines signed in to the same account find each other through the installed Monosystem, and a Task can run on any of them.",
+  "binary_name": "oxnet-runtime",
+  "repo": "monolexai/OXnet",
+  "docs_url": "https://docs.monolex.ai/guides/oxnet",
+  "source": "openclis",
+  "owner": "@openclis",
+  "category": "developer-tools",
+  "companions": ["openclis-vault", "monosystem"],
+  "companions_min": {"openclis-vault": "0.1.13", "monosystem": "0.5.182"}
+}

@@ -1,0 +1,3 @@
+[submodule "vendor/OSOX"]
+	path = vendor/OSOX
+	url = https://github.com/monolexai/OSOX.git
