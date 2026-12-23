@@ -1,0 +1,9 @@
+[package]
+name = "oxv1-kernel"
+version = "0.0.0"
+edition = "2021"
+license = "Apache-2.0"
+publish = false
+description = "Pure OXv1 execution decisions, independent of runtime adapters"
+
+[dependencies]

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "title": "OXnet host · pinned OX TUI",
+  "help": [
+    "Enter send · Escape cancel · Ctrl+C/Ctrl+D clear/exit · /help",
+    "Ctrl+O expand tools/help · Ctrl+T hide/show thinking",
+    "Paints each turn as the host runs it; the settle reads it back from history; automatic reconnect is not enabled.",
+    "Session actions use the selected host. Available commands and controls follow that host's capabilities.",
+    "/approve and /deny answer the displayed request; /client approve ID yes|no is also available.",
+    "/client graph OPERATION [AFTER] reads a bounded native graph page; recorded worker PIDs are not live-process claims.",
+    "/quit detaches this UI; accepted host work continues. Relaunch oxnet in the same directory to reopen.",
+    "/model and /thinking set this session's own model and level on the host; they take effect from its next turn.",
+    "/compact folds this session's earlier turns into one summary on the host; it is refused while a turn runs.",
+    "/tree moves this session to an earlier entry (a chosen message returns to the editor); other branches remain in the archive. /fork and /clone open a new session.",
+    "/login and /logout use shared authentication for this selected host when it publishes its auth context. Older hosts keep chat but require a new host before these commands are available.",
+    "/new and /resume select native sessions. /client status and /client graph inspect native operation receipts.",
+    "/client resident reads this host's native OX identity, desired mode, activity, readiness, durable work, and outcome when the host advertises resident lifecycle support."
+  ],
+  "commands": [
+    {"name": "client", "description": "Host client: graph OP [AFTER], help, status, resident, approve ID yes|no", "forward": ""},
+    {"name": "quit", "description": "Detach UI without stopping host work", "forward": null}
+  ]
+}

@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+ox_repo=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+exec "$ox_repo/oxv1" "$@"

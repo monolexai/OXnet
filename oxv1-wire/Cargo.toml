@@ -1,0 +1,15 @@
+[package]
+name = "oxv1-wire"
+version = "0.0.0"
+edition = "2021"
+publish = false
+license = "Apache-2.0"
+description = "Neutral bounded JSONL framing shared by OXv1 runtime and painter"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+oxnet-remote-wire = { path = "../oxnet-remote-wire" }
+ox-wire = { git = "https://github.com/monolexai/OSOX.git", rev = "38f3c6ab3bbf8d1778dc5fcd838e22364dfd5409" }
+ox-jsonl = { git = "https://github.com/monolexai/OSOX.git", rev = "38f3c6ab3bbf8d1778dc5fcd838e22364dfd5409" }

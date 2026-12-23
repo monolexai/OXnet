@@ -1,0 +1,40 @@
+[package]
+name = "oxv1-client"
+version = "0.1.116"
+edition = "2021"
+license = "Apache-2.0"
+publish = false
+description = "IPC frontend bridge and native OXv1 Host launcher"
+
+[[bin]]
+name = "oxv1-client"
+path = "src/main.rs"
+
+[[bin]]
+name = "oxnet"
+path = "src/main.rs"
+required-features = ["oxnet"]
+
+[features]
+oxnet = []
+
+[dependencies]
+base64 = "0.22"
+image = { version = "0.25.8", default-features = false, features = ["png", "jpeg", "gif", "webp"] }
+lz4_flex = { version = "0.13.1", default-features = false, features = ["std", "safe-encode", "safe-decode"] }
+tempfile = "3"
+pulldown-cmark = { version = "0.10.3", default-features = false, features = ["html"] }
+syntect = { version = "5.3.0", default-features = false, features = ["default-syntaxes", "html", "regex-fancy"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+uuid = { version = "1", features = ["v4"] }
+sha2 = "0.10"
+libc = "0.2"
+memchr = "2"
+oxv1-wire = { path = "../oxv1-wire" }
+ox-wire = { git = "https://github.com/monolexai/OSOX.git", rev = "38f3c6ab3bbf8d1778dc5fcd838e22364dfd5409" }
+ox-queue = { git = "https://github.com/monolexai/OSOX.git", rev = "38f3c6ab3bbf8d1778dc5fcd838e22364dfd5409" }
+ox-resources = { git = "https://github.com/monolexai/OSOX.git", rev = "38f3c6ab3bbf8d1778dc5fcd838e22364dfd5409" }
+
+[target.'cfg(all(target_os = "macos", target_arch = "aarch64"))'.dependencies]
+sha2 = { version = "0.10", features = ["asm"] }
