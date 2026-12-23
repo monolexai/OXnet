@@ -1,0 +1,15 @@
+#!/bin/sh
+set -eu
+ox_entry=$0
+while [ -L "$ox_entry" ]; do
+    ox_link=$(readlink "$ox_entry")
+    case "$ox_link" in /*) ox_entry=$ox_link ;; *) ox_entry=$(dirname "$ox_entry")/$ox_link ;; esac
+done
+ox_repo=$(CDPATH= cd -- "$(dirname -- "$ox_entry")" && pwd)
+ox_client=${OXV1_CLIENT_BIN:-"$ox_repo/.local/ox1/current/oxv1-client"}
+case "$ox_client" in /*) ;; *) echo "OXV1_CLIENT_BIN must be absolute" >&2; exit 2 ;; esac
+if [ ! -x "$ox_client" ]; then
+    echo "OXv1 surface is not built. Run: $ox_repo/scripts/build-ox1.sh" >&2
+    exit 2
+fi
+exec "$ox_client" launch "$@"

@@ -1,0 +1,20 @@
+{
+  "name": "oxnet",
+  "version": "0.1.118",
+  "description": "OXnet terminal: AI agents that work across all your signed-in machines",
+  "ai_use": "Run oxnet in a terminal, or oxnet --once <prompt> for a one-shot run. A Task can name any other machine signed in to the same account (monosystem login).",
+  "repo": "monolexai/OXnet",
+  "binary_name": "oxnet",
+  "aliases": ["oxn"],
+  "source": "openclis",
+  "owner": "@openclis",
+  "category": "ai-sessions",
+  "pairs_with": "ox,oxnet-runtime,monosystem",
+  "companions": ["oxnet-runtime", "ox"],
+  "companions_min": {"oxnet-runtime": "0.1.118"},
+  "homepage": "https://monolex.ai",
+  "docs_url": "https://docs.monolex.ai/guides/oxnet",
+  "source_url": "https://github.com/monolexAI/OXnet",
+  "vendor": "Umzikim Inc",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0"
+}

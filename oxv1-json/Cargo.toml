@@ -1,0 +1,12 @@
+[package]
+name = "oxv1-json"
+version = "0.0.0"
+edition = "2021"
+publish = false
+license = "Apache-2.0"
+description = "Quota-backed validated JSON views, with bounded tokens and decoded text"
+
+[dependencies]
+ox-memory = { git = "https://github.com/monolexai/OSOX.git", rev = "38f3c6ab3bbf8d1778dc5fcd838e22364dfd5409" }
+serde = "1"
+serde_json = "1"
