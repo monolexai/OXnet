@@ -1,0 +1,15 @@
+[package]
+name = "ox-host-wire"
+version = "0.0.0"
+edition = "2021"
+publish = false
+license = "Apache-2.0"
+description = "What the engine of OX and its clients say to each other, line by line"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+ox-remote-wire = { path = "../ox-remote-wire" }
+ox-wire = { git = "https://github.com/monolexai/ox.git", rev = "1445553d591d74d599bd9477a99c163593622d2a" }
+ox-jsonl = { git = "https://github.com/monolexai/ox.git", rev = "1445553d591d74d599bd9477a99c163593622d2a" }
