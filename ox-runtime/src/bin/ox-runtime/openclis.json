@@ -1,0 +1,19 @@
+{
+  "name": "ox-runtime",
+  "version": "0.1.142",
+  "description": "The engine of OX: conversations, tools, sign-ins and work on your other machines",
+  "ai_use": "Engine for ox and 02. Run ox-runtime login, ox-runtime providers, ox-runtime models --json or ox-runtime rpc. Machines signed in to the same account find each other through the installed Monosystem, and a Task can run on any of them.",
+  "binary_name": "ox-runtime",
+  "repo": "monolexai/ox-runtime",
+  "source": "openclis",
+  "owner": "@openclis",
+  "category": "developer-tools",
+  "pairs_with": "ox,02",
+  "companions": ["openclis-vault", "monosystem"],
+  "companions_min": {"openclis-vault": "0.1.13", "monosystem": "0.5.188"},
+  "homepage": "https://monolex.ai",
+  "docs_url": "https://docs.monolex.ai/guides/ox",
+  "source_url": "https://github.com/monolexai/ox-runtime",
+  "vendor": "Umzikim Inc",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0"
+}
