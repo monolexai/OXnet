@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "title": "OX",
+  "help": [
+    "Enter sends · Escape stops the answer · Ctrl+C or Ctrl+D leaves · /help lists the commands",
+    "Ctrl+O opens tool output and this help · Ctrl+T shows or hides thinking",
+    "/quit closes this window; work that runs goes on. ox session opens a conversation again.",
+    "/new starts a conversation, /resume opens an earlier one.",
+    "/model and /thinking set this conversation's own model and level, from its next turn on.",
+    "/compact folds the earlier turns into one summary when no turn runs.",
+    "/tree goes back to an earlier entry; a chosen message returns to the input. /fork and /clone open a new conversation.",
+    "/approve and /deny answer a question for permission.",
+    "/client status, /client graph OPERATION [AFTER] and /client resident tell about the service behind this window."
+  ],
+  "commands": [
+    {"name": "client", "description": "Service: status, graph OP [AFTER], resident, approve ID yes|no, help", "forward": ""},
+    {"name": "quit", "description": "Close this window; work that runs goes on", "forward": null}
+  ]
+}

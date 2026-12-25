@@ -1,0 +1,9 @@
+[package]
+name = "ox-core"
+version = "0.0.0"
+edition = "2021"
+license = "Apache-2.0"
+publish = false
+description = "The states and rules of a conversation, without files, processes or models"
+
+[dependencies]

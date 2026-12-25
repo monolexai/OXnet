@@ -1,0 +1,13 @@
+{
+  "name": "oxv1-runtime",
+  "version": "0.1.141",
+  "description": "The engine of OX, for a setup that names it oxv1-runtime",
+  "ai_use": "Use ox-runtime. oxv1-runtime is the same engine under an earlier name.",
+  "binary_name": "oxv1-runtime",
+  "repo": "monolexai/ox-runtime",
+  "source": "openclis",
+  "owner": "@openclis",
+  "category": "developer-tools",
+  "companions": ["openclis-vault", "monosystem"],
+  "companions_min": {"openclis-vault": "0.1.13", "monosystem": "0.5.188"}
+}
