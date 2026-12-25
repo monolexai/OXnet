@@ -1,0 +1,28 @@
+:root { color-scheme: light dark; font: 1rem/1.55 system-ui, sans-serif; }
+body { margin: 2rem auto; max-width: 78ch; padding: 0 1rem; overflow-wrap: anywhere; }
+header, footer, article { padding-block: 1rem; }
+nav { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1rem; margin-bottom: 1rem; }
+h1 { font-size: 1.65rem; }
+article { border-block-start: 1px solid #8886; }
+article > h2:first-child { font-size: 1rem; margin: 0 0 .5rem; }
+small { font-size: .8rem; font-weight: normal; margin-inline-start: .4rem; }
+summary { cursor: pointer; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #8881; padding: .7rem; }
+code { font-family: ui-monospace, monospace; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; }
+th, td { text-align: start; border: 1px solid #8886; padding: .25rem .5rem; }
+blockquote { border-inline-start: 3px solid #8886; margin-inline-start: 0; padding-inline-start: 1rem; }
+code .comment { color: #627266; }
+code .keyword, code .storage { color: #76449c; }
+code .string { color: #27603c; }
+code .constant { color: #8d481d; }
+@media (prefers-color-scheme: dark) {
+  code .comment { color: #9caba0; }
+  code .keyword, code .storage { color: #cd9ff0; }
+  code .string { color: #94d1a2; }
+  code .constant { color: #e4ab7e; }
+}
+.record { display: none; }
+.record.current, #all-entries:target ~ main > .record { display: block; }
+.branch:target ~ main > .record { display: none; }

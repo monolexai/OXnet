@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
+<title id="title">One question across two machines</title>
+<desc id="desc">A parent on macOS asks a child on Linux to read profile.txt. The child returns the rule to the same task. The historical choice remains open.</desc>
+<rect width="960" height="330" rx="18" fill="#112426"/>
+<g font-family="ui-monospace,Menlo,monospace" font-size="16">
+<text x="33" y="41" fill="#91e7c6">OX  /  REMOTE READ</text>
+<text x="927" y="41" fill="#b8ccca" text-anchor="end">WORKED EXAMPLE</text>
+<g fill="#203b3c">
+<rect x="29" y="69" width="340" height="190" rx="10"/>
+<rect x="591" y="69" width="340" height="190" rx="10"/>
+</g>
+<g fill="#91e7c6"><text x="49" y="103">macOS · PARENT</text><text x="611" y="103">Linux · CHILD</text></g>
+<g fill="#f2f7f5" font-family="Arial,sans-serif" font-size="22">
+<text x="49" y="146">Which rule does the</text><text x="49" y="175">lab machine load?</text>
+<text x="611" y="146">Read profile.txt in the</text><text x="611" y="175">archive folder.</text>
+</g>
+<g fill="#ffca82" font-size="19"><text x="49" y="226">1.02 × x − 2</text><text x="611" y="226">1.02 × x − 2</text></g>
+<g text-anchor="middle"><text x="480" y="119" fill="#91e7c6">Read request</text><text x="480" y="202" fill="#ffca82">Result</text></g>
+<path d="M380 138H579M569 131L579 138L569 145" fill="none" stroke="#91e7c6" stroke-width="2.5"/>
+<path d="M579 220H380M390 213L380 220L390 227" fill="none" stroke="#ffca82" stroke-width="2.5"/>
+<text x="480" y="302" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#d8e9e7">The original task now has the current rule. Which rule was in use when the reading was taken?</text>
+</g></svg>

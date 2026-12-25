@@ -1,0 +1,20 @@
+{
+  "name": "oxnet",
+  "version": "0.1.140",
+  "description": "An earlier name of ox: it opens OX",
+  "ai_use": "Use ox. oxnet and oxn open the same program, with the same conversations and options.",
+  "repo": "monolexai/ox-runtime",
+  "binary_name": "oxnet",
+  "aliases": ["oxn"],
+  "source": "openclis",
+  "owner": "@openclis",
+  "category": "ai-sessions",
+  "pairs_with": "ox,ox-runtime,monosystem",
+  "companions": ["ox-runtime", "ox"],
+  "companions_min": {"ox-runtime": "0.1.138"},
+  "homepage": "https://monolex.ai",
+  "docs_url": "https://docs.monolex.ai/guides/ox",
+  "source_url": "https://github.com/monolexai/ox-runtime",
+  "vendor": "Umzikim Inc",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0"
+}
