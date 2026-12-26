@@ -1,0 +1,14 @@
+{
+  "name": "oxnet-runtime",
+  "version": "0.1.144",
+  "description": "The engine of OX, for an oxnet installed before 0.1.140",
+  "ai_use": "Use ox-runtime. oxnet-runtime is the same engine under an earlier name.",
+  "binary_name": "oxnet-runtime",
+  "repo": "monolexai/ox-runtime",
+  "docs_url": "https://docs.monolex.ai/guides/ox",
+  "source": "openclis",
+  "owner": "@openclis",
+  "category": "developer-tools",
+  "companions": ["openclis-vault", "monosystem"],
+  "companions_min": {"openclis-vault": "0.1.13", "monosystem": "0.5.188"}
+}
