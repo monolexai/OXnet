@@ -1,0 +1,17 @@
+/target/
+**/target/
+**/node_modules/
+/.local/
+/.artifacts/
+/.monogram/
+/scripts/__pycache__/
+/.niia/session-order/
+.DS_Store
+.env
+.env.*
+auth.json
+credentials.json
+*.pem
+*.key
+*.p12
+*.pfx

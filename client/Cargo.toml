@@ -1,0 +1,40 @@
+[package]
+name = "ox-client"
+version = "0.1.140"
+edition = "2021"
+license = "Apache-2.0"
+publish = false
+description = "What a screen of OX speaks with: it starts the engine and carries the conversation"
+
+[[bin]]
+name = "oxv1-client"
+path = "src/main.rs"
+
+[[bin]]
+name = "oxnet"
+path = "src/oxnet.rs"
+
+[features]
+whole = []
+
+[dependencies]
+base64 = "0.22"
+image = { version = "0.25.8", default-features = false, features = ["png", "jpeg", "gif", "webp"] }
+lz4_flex = { version = "0.13.1", default-features = false, features = ["std", "safe-encode", "safe-decode"] }
+tempfile = "3"
+pulldown-cmark = { version = "0.10.3", default-features = false, features = ["html"] }
+syntect = { version = "5.3.0", default-features = false, features = ["default-syntaxes", "html", "regex-fancy"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+uuid = { version = "1", features = ["v4"] }
+sha2 = "0.10"
+libc = "0.2"
+memchr = "2"
+ox-host-wire = { path = "../ox-host-wire" }
+ox-native = { path = "../ox-native" }
+ox-wire = { git = "https://github.com/monolexai/ox.git", rev = "643a99c66ad1fd52b9a05f3ed48487f79eb6ca23" }
+ox-queue = { git = "https://github.com/monolexai/ox.git", rev = "643a99c66ad1fd52b9a05f3ed48487f79eb6ca23" }
+ox-resources = { git = "https://github.com/monolexai/ox.git", rev = "643a99c66ad1fd52b9a05f3ed48487f79eb6ca23" }
+
+[target.'cfg(all(target_os = "macos", target_arch = "aarch64"))'.dependencies]
+sha2 = { version = "0.10", features = ["asm"] }
